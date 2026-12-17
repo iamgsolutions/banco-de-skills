@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Sintetiza entrevistas y reseñas anónimas para detectar necesidades sin inventar testimonios.
 
 - **Qué aportar** · Comentarios numerados, pregunta y segmento si consta.
-- **Qué obtienes** · Tabla de temas, menciones y referencias, más dos preguntas de validación.
+- **Qué obtienes** · Qué investigar primero y qué corregir después, con recuentos y comentarios de referencia.
 - **Cómo probarla** · «Usa la habilidad mg-entrevistas. A pide rapidez. B pide más detalle. C pide rapidez.»
 - **Qué comprobar** · Rapidez aparece en dos de tres comentarios. Evita extrapolar al mercado.
 

@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Revisa preguntas y mensajes de un formulario para reducir esfuerzo innecesario.
 
 - **Qué aportar** · Objetivo, campos, cuáles son obligatorios y pantallas de error.
-- **Qué obtienes** · Campos que conservar, aplazar o eliminar y una propuesta de texto de confirmación.
+- **Qué obtienes** · Los campos mínimos, qué quitar y el texto exacto del botón, la confirmación y el error.
 - **Cómo probarla** · «Usa la habilidad mg-formulario. Para recibir un catálogo por correo se pide también dirección postal.»
 - **Qué comprobar** · Cuestiona pedir la dirección y conserva el correo.
 

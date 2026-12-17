@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Revisa una captura de interfaz y propone cambios concretos en jerarquía, textos y navegación.
 
 - **Qué aportar** · Captura o descripción, tarea principal y dispositivo.
-- **Qué obtienes** · Tres mejoras ordenadas por impacto, con texto alternativo y prueba de uso.
+- **Qué obtienes** · El cambio prioritario, los nuevos textos de pantalla y una prueba de uso pendiente.
 - **Cómo probarla** · «Usa la habilidad mg-interfaz. Dos botones del mismo tamaño dicen Continuar y Más al pedir una cita.»
 - **Qué comprobar** · Propone una acción principal inequívoca y cómo comprobar si se entiende.
 

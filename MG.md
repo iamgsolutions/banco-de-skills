@@ -2,7 +2,9 @@
 
 # 25 skills de MG Solutions
 
-[Descargar las 25 en un paquete](https://github.com/iamgsolutions/banco-de-skills/raw/refs/heads/main/paquetes/25-skills-de-mg.zip). Extrae el paquete una vez y carga únicamente los ZIP individuales que necesites. Cada skill contiene instrucciones en español, sin scripts ni conectores obligatorios.
+**Para usarla ahora**, pulsa el título, copia las instrucciones en Claude o ChatGPT y añade tu caso sin datos privados. Recibirás el resultado. Pide «Explícame cómo lo has hecho» si quieres aprender el método.
+
+**Para reutilizarla**, [descarga las 25](https://github.com/iamgsolutions/banco-de-skills/raw/refs/heads/main/paquetes/25-skills-de-mg.zip), extrae el paquete una vez y carga solo el ZIP de la tarea elegida si tu cuenta lo permite.
 
 | Tarea | Qué hace | Descarga y ejemplo |
 |---|---|---|

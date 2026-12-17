@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Prepara pruebas funcionales a partir de un comportamiento esperado y sus límites.
 
 - **Qué aportar** · Función, reglas y datos ficticios.
-- **Qué obtienes** · Tabla priorizada con casos normales, de borde y de recuperación.
+- **Qué obtienes** · Una tabla de pruebas propuestas, ordenadas por riesgo, con entrada, acción y resultado comprobable.
 - **Cómo probarla** · «Usa la habilidad mg-pruebas. Un campo acepta entre 1 y 50 caracteres.»
 - **Qué comprobar** · Incluye 0, 1, 50 y 51 caracteres sin afirmar que se ha ejecutado.
 

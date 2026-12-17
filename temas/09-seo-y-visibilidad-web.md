@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Revisa el texto de una página aportada para responder mejor a una búsqueda concreta.
 
 - **Qué aportar** · Consulta del cliente y texto visible de la página.
-- **Qué obtienes** · Antes y después de tres fragmentos con motivo y datos pendientes.
+- **Qué obtienes** · Textos de sustitución por sección y, si hace falta, un dato que verificar.
 - **Cómo probarla** · «Usa la habilidad mg-visibilidad. La consulta pregunta por plazos. La página solo indica que se trabaja por encargo.»
 - **Qué comprobar** · Propone aclarar el plazo y solicita la cifra antes de publicar.
 

@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Convierte una idea propia en varias piezas para redes con enfoques diferenciados.
 
 - **Qué aportar** · Idea, público, canal, ejemplo real y tono.
-- **Qué obtienes** · Tres borradores con fecha propuesta, texto y recurso visual sugerido.
+- **Qué obtienes** · Tres textos listos para publicar, cada uno con un enfoque distinto, salvo que se pida otra cantidad.
 - **Cómo probarla** · «Usa la habilidad mg-contenidos. Explicar qué incluye una primera visita. Solo se confirma la revisión inicial.»
 - **Qué comprobar** · Cada pieza tiene un enfoque propio. Evita añadir servicios.
 

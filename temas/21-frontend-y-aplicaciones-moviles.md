@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Planifica cómo adaptar una pantalla de escritorio a un teléfono sin perder la tarea principal.
 
 - **Qué aportar** · Pantalla, acción prioritaria, contenido y restricciones.
-- **Qué obtienes** · Esquema de lectura en móvil y pruebas para distintos anchos.
+- **Qué obtienes** · El orden de la pantalla en móvil, el comportamiento de la acción y pruebas pendientes por ancho.
 - **Cómo probarla** · «Usa la habilidad mg-movil. Listado de seis columnas con filtro y botón de edición.»
 - **Qué comprobar** · La acción y la identidad de cada fila siguen claras en pantallas estrechas.
 

@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Transforma una idea de software en tareas pequeñas y criterios que se puedan probar.
 
 - **Qué aportar** · Problema, usuario, flujo actual y límites.
-- **Qué obtienes** · Historia de uso, lista de tareas y escenarios de aceptación.
+- **Qué obtienes** · Un encargo copiable para desarrollo con alcance, restricciones y pruebas de aceptación observables.
 - **Cómo probarla** · «Usa la habilidad mg-requisitos. Una pantalla debe filtrar pedidos por fecha. Sin rango definido.»
 - **Qué comprobar** · Incluye un caso sin resultados y qué ocurre si las fechas están invertidas.
 

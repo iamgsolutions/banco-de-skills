@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Convierte una tarea repetitiva en un flujo propuesto con revisión humana y control de duplicados.
 
 - **Qué aportar** · Tarea actual, herramientas, frecuencia y excepciones.
-- **Qué obtienes** · Mapa de pasos, excepciones y simulación sin conectar servicios.
+- **Qué obtienes** · El flujo mínimo y el resultado de repetir el mismo lote, incluidas las excepciones.
 - **Cómo probarla** · «Usa la habilidad mg-automatizacion. Cada solicitud de formulario genera una tarea. Puede recibirse dos veces el mismo ID.»
 - **Qué comprobar** · Una sola tarea por ID y revisión de registros incompletos.
 

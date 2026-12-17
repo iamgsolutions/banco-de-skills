@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Prepara un borrador de respuesta a una consulta o queja a partir de los datos confirmados.
 
 - **Qué aportar** · Mensaje anonimizado, hechos verificados, límites y tono.
-- **Qué obtienes** · Borrador de hasta 110 palabras y, aparte, notas internas de comprobación.
+- **Qué obtienes** · Solo el mensaje listo para copiar, sin encabezados, comillas ni notas internas.
 - **Cómo probarla** · «Usa la habilidad mg-consulta. Cliente pregunta si su pedido llega mañana. Solo consta que se ha preparado.»
 - **Qué comprobar** · Reconoce que la entrega está sin confirmar y propone comprobarla.
 

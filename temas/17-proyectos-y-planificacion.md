@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Convierte un objetivo y una fecha en un plan de entregas comprobables.
 
 - **Qué aportar** · Objetivo, fecha, recursos y dependencias.
-- **Qué obtienes** · Hitos, responsables conocidos, dependencias y criterios de finalización.
+- **Qué obtienes** · Un sí o un no sobre el plazo, la primera fecha viable y los hitos que la determinan.
 - **Cómo probarla** · «Usa la habilidad mg-proyecto. Publicación el viernes. Revisión externa de dos días y preparación de un día.»
 - **Qué comprobar** · Reserva la revisión antes de publicar y aclara si los días son laborables.
 

@@ -2,7 +2,7 @@
   {
     "tipo": "Documentos y ofimática",
     "titulo": "Informe a partir de notas",
-    "resultado": "Resumen de cuatro líneas, tabla de avance con fuente por fila y próximo paso para cada bloqueo.",
+    "resultado": "Un párrafo de avance para el destinatario con la cifra comprobada, el bloqueo y el siguiente paso.",
     "nombre": "mg-informe",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-informe/SKILL.md",
@@ -16,7 +16,7 @@
   {
     "tipo": "Organización y productividad",
     "titulo": "Plan semanal realista",
-    "resultado": "Agenda por bloques, horas libres, tareas aplazadas y un cambio que liberaría tiempo.",
+    "resultado": "Una agenda por día con horas, huecos libres y lo que queda fuera.",
     "nombre": "mg-semana",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-semana/SKILL.md",
@@ -30,7 +30,7 @@
   {
     "tipo": "Atención al cliente",
     "titulo": "Respuesta a un cliente",
-    "resultado": "Borrador de hasta 110 palabras y, aparte, notas internas de comprobación.",
+    "resultado": "Solo el mensaje listo para copiar, sin encabezados, comillas ni notas internas.",
     "nombre": "mg-consulta",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-consulta/SKILL.md",
@@ -44,7 +44,7 @@
   {
     "tipo": "Ventas y presupuestos",
     "titulo": "Borrador de presupuesto",
-    "resultado": "Tabla de conceptos e importes, subtotal, exclusiones y condiciones por confirmar.",
+    "resultado": "Un presupuesto para el cliente con desglose, subtotal, extras aparte y condiciones pendientes.",
     "nombre": "mg-presupuesto",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-presupuesto/SKILL.md",
@@ -58,7 +58,7 @@
   {
     "tipo": "Estrategia y precios",
     "titulo": "Comparar dos ofertas propias",
-    "resultado": "Tabla comparable, diferencias de alcance y una pregunta antes de elegir.",
+    "resultado": "La opción que cabe en tu agenda y una comparativa de horas y margen por hora.",
     "nombre": "mg-oferta",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-oferta/SKILL.md",
@@ -72,7 +72,7 @@
   {
     "tipo": "Investigación de mercado",
     "titulo": "Aprender de comentarios",
-    "resultado": "Tabla de temas, menciones y referencias, más dos preguntas de validación.",
+    "resultado": "Qué investigar primero y qué corregir después, con recuentos y comentarios de referencia.",
     "nombre": "mg-entrevistas",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-entrevistas/SKILL.md",
@@ -86,7 +86,7 @@
   {
     "tipo": "Marketing y comunicación",
     "titulo": "Plan de campaña",
-    "resultado": "Calendario con canal, pieza, objetivo y medida de seguimiento.",
+    "resultado": "Un plan por canal con texto breve, tiempo asignado y una forma de medir el resultado.",
     "nombre": "mg-campana",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-campana/SKILL.md",
@@ -100,7 +100,7 @@
   {
     "tipo": "Redacción y redes sociales",
     "titulo": "Calendario de contenidos",
-    "resultado": "Tres borradores con fecha propuesta, texto y recurso visual sugerido.",
+    "resultado": "Tres textos listos para publicar, cada uno con un enfoque distinto, salvo que se pida otra cantidad.",
     "nombre": "mg-contenidos",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-contenidos/SKILL.md",
@@ -114,7 +114,7 @@
   {
     "tipo": "SEO y visibilidad web",
     "titulo": "Revisión de una página web",
-    "resultado": "Antes y después de tres fragmentos con motivo y datos pendientes.",
+    "resultado": "Textos de sustitución por sección y, si hace falta, un dato que verificar.",
     "nombre": "mg-visibilidad",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-visibilidad/SKILL.md",
@@ -128,7 +128,7 @@
   {
     "tipo": "Web, anuncios y conversión",
     "titulo": "Mejorar un formulario",
-    "resultado": "Campos que conservar, aplazar o eliminar y una propuesta de texto de confirmación.",
+    "resultado": "Los campos mínimos, qué quitar y el texto exacto del botón, la confirmación y el error.",
     "nombre": "mg-formulario",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-formulario/SKILL.md",
@@ -142,7 +142,7 @@
   {
     "tipo": "Marca y diseño gráfico",
     "titulo": "Ficha de diseño",
-    "resultado": "Brief de producción, dos composiciones alternativas y controles antes de exportar.",
+    "resultado": "Una composición que se pueda montar, con el texto definitivo y una comprobación de legibilidad.",
     "nombre": "mg-identidad",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-identidad/SKILL.md",
@@ -156,7 +156,7 @@
   {
     "tipo": "Interfaces y experiencia de usuario",
     "titulo": "Revisión de una pantalla",
-    "resultado": "Tres mejoras ordenadas por impacto, con texto alternativo y prueba de uso.",
+    "resultado": "El cambio prioritario, los nuevos textos de pantalla y una prueba de uso pendiente.",
     "nombre": "mg-interfaz",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-interfaz/SKILL.md",
@@ -170,7 +170,7 @@
   {
     "tipo": "Figma y desarrollo visual",
     "titulo": "Entrega de diseño a desarrollo",
-    "resultado": "Ficha con anatomía, estados, reglas de tamaño y criterios de aceptación.",
+    "resultado": "Una ficha breve para desarrollo con medidas, comportamiento y criterios de aceptación.",
     "nombre": "mg-componentes",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-componentes/SKILL.md",
@@ -184,7 +184,7 @@
   {
     "tipo": "Vídeo, voz y multimedia",
     "titulo": "Guion para vídeo corto",
-    "resultado": "Tabla con tiempo, plano, locución y rótulo. Suma de segundos y prueba de lectura.",
+    "resultado": "Un guion de rodaje con segundos, imagen, voz y rótulo de cada plano.",
     "nombre": "mg-guion",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-guion/SKILL.md",
@@ -198,7 +198,7 @@
   {
     "tipo": "Análisis y visualización de datos",
     "titulo": "Control de cifras",
-    "resultado": "Incidencias con número de fila, suma comprobable y preguntas para resolver diferencias.",
+    "resultado": "El neto confirmado con una suma verificable y las filas que requieren revisión.",
     "nombre": "mg-datos",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-datos/SKILL.md",
@@ -212,7 +212,7 @@
   {
     "tipo": "Gestión y operaciones",
     "titulo": "Comparativa de proveedores",
-    "resultado": "Tabla con coste comparable, condiciones y pregunta para cada proveedor.",
+    "resultado": "Coste comparable de cada opción y la condición exacta que cambia la elección.",
     "nombre": "mg-proveedores",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-proveedores/SKILL.md",
@@ -226,7 +226,7 @@
   {
     "tipo": "Proyectos y planificación",
     "titulo": "Plan de proyecto",
-    "resultado": "Hitos, responsables conocidos, dependencias y criterios de finalización.",
+    "resultado": "Un sí o un no sobre el plazo, la primera fecha viable y los hitos que la determinan.",
     "nombre": "mg-proyecto",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-proyecto/SKILL.md",
@@ -240,7 +240,7 @@
   {
     "tipo": "Conocimiento e investigación",
     "titulo": "Rastreo de fuentes",
-    "resultado": "Matriz de afirmaciones, respaldo y reformulación prudente.",
+    "resultado": "El texto corregido listo para usar y una relación breve de cambios con sus fuentes.",
     "nombre": "mg-fuentes",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-fuentes/SKILL.md",
@@ -254,7 +254,7 @@
   {
     "tipo": "Google Workspace y automatización",
     "titulo": "Mapa de automatización",
-    "resultado": "Mapa de pasos, excepciones y simulación sin conectar servicios.",
+    "resultado": "El flujo mínimo y el resultado de repetir el mismo lote, incluidas las excepciones.",
     "nombre": "mg-automatizacion",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-automatizacion/SKILL.md",
@@ -268,7 +268,7 @@
   {
     "tipo": "Desarrollo y planificación técnica",
     "titulo": "Ficha para desarrollo",
-    "resultado": "Historia de uso, lista de tareas y escenarios de aceptación.",
+    "resultado": "Un encargo copiable para desarrollo con alcance, restricciones y pruebas de aceptación observables.",
     "nombre": "mg-requisitos",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-requisitos/SKILL.md",
@@ -282,7 +282,7 @@
   {
     "tipo": "Frontend y aplicaciones móviles",
     "titulo": "Adaptación a móvil",
-    "resultado": "Esquema de lectura en móvil y pruebas para distintos anchos.",
+    "resultado": "El orden de la pantalla en móvil, el comportamiento de la acción y pruebas pendientes por ancho.",
     "nombre": "mg-movil",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-movil/SKILL.md",
@@ -296,7 +296,7 @@
   {
     "tipo": "Backend y bases de datos",
     "titulo": "Modelo de datos",
-    "resultado": "Diccionario de campos, relaciones y tres pruebas de consistencia.",
+    "resultado": "Las tablas mínimas con sus claves y un ejemplo de totales por registro sin duplicidades.",
     "nombre": "mg-modelo-datos",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-modelo-datos/SKILL.md",
@@ -310,7 +310,7 @@
   {
     "tipo": "Pruebas, rendimiento y mantenimiento",
     "titulo": "Pruebas de una función",
-    "resultado": "Tabla priorizada con casos normales, de borde y de recuperación.",
+    "resultado": "Una tabla de pruebas propuestas, ordenadas por riesgo, con entrada, acción y resultado comprobable.",
     "nombre": "mg-pruebas",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-pruebas/SKILL.md",
@@ -324,7 +324,7 @@
   {
     "tipo": "IA, agentes e instrucciones",
     "titulo": "Comparar dos prompts",
-    "resultado": "Tabla comparativa y cambio mínimo propuesto con su justificación.",
+    "resultado": "Una decisión de uso, resultados comparados y el mínimo que falta probar.",
     "nombre": "mg-evaluacion",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-evaluacion/SKILL.md",
@@ -338,7 +338,7 @@
   {
     "tipo": "Nube y publicación de software",
     "titulo": "Plan de publicación web",
-    "resultado": "Lista de comprobación con responsable, evidencia y condición para detenerse.",
+    "resultado": "Una decisión sobre publicar, condiciones para avanzar y plan de recuperación verificable.",
     "nombre": "mg-publicacion",
     "origen": "MG Solutions",
     "fuente": "https://github.com/iamgsolutions/banco-de-skills/blob/main/skills-mg/mg-publicacion/SKILL.md",

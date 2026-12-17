@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Compara variantes de una oferta según costes facilitados, horas y valor para el cliente.
 
 - **Qué aportar** · Dos versiones, precios, horas y costes directos.
-- **Qué obtienes** · Tabla comparable, diferencias de alcance y una pregunta antes de elegir.
+- **Qué obtienes** · La opción que cabe en tu agenda y una comparativa de horas y margen por hora.
 - **Cómo probarla** · «Usa la habilidad mg-oferta. A cobra 300 €, cuesta 60 € y lleva 4 h. B cobra 400 €, cuesta 40 € y lleva 8 h.»
 - **Qué comprobar** · A deja 60 € por hora y B 45 €, antes de otros costes.
 

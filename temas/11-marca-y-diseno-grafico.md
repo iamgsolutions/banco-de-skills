@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Prepara una dirección visual para una pieza gráfica con los materiales de marca aportados.
 
 - **Qué aportar** · Objetivo, canal, dimensiones, texto, logo y colores si existen.
-- **Qué obtienes** · Brief de producción, dos composiciones alternativas y controles antes de exportar.
+- **Qué obtienes** · Una composición que se pueda montar, con el texto definitivo y una comprobación de legibilidad.
 - **Cómo probarla** · «Usa la habilidad mg-identidad. Cartel cuadrado para anunciar horario de verano. Azul de marca y fondo blanco.»
 - **Qué comprobar** · El horario debe destacar. Solicita fechas y horas si faltan.
 

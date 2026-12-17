@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Transforma una ficha visual en especificaciones para quien implementa un componente.
 
 - **Qué aportar** · Pantalla, medidas disponibles, variantes y restricciones de marca.
-- **Qué obtienes** · Ficha con anatomía, estados, reglas de tamaño y criterios de aceptación.
+- **Qué obtienes** · Una ficha breve para desarrollo con medidas, comportamiento y criterios de aceptación.
 - **Cómo probarla** · «Usa la habilidad mg-componentes. Botón de reserva con etiqueta larga. Solo se ve el diseño de escritorio.»
 - **Qué comprobar** · Incluye un caso de móvil con texto largo y deja medidas sin confirmar.
 

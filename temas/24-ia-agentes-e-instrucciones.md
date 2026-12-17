@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Compara dos instrucciones de IA con el mismo conjunto de ejemplos y criterios.
 
 - **Qué aportar** · Versiones A y B, tarea, resultados observados y prioridades.
-- **Qué obtienes** · Tabla comparativa y cambio mínimo propuesto con su justificación.
+- **Qué obtienes** · Una decisión de uso, resultados comparados y el mínimo que falta probar.
 - **Cómo probarla** · «Usa la habilidad mg-evaluacion. A y B deben resumir pedidos. Solo hay una respuesta de A.»
 - **Qué comprobar** · No declara ganadora. Pide la respuesta de B al mismo caso.
 

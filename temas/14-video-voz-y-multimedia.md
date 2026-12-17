@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Prepara un guion cronometrado de un vídeo educativo usando ejemplos aportados.
 
 - **Qué aportar** · Tema, duración, público y material disponible.
-- **Qué obtienes** · Tabla con tiempo, plano, locución y rótulo. Suma de segundos y prueba de lectura.
+- **Qué obtienes** · Un guion de rodaje con segundos, imagen, voz y rótulo de cada plano.
 - **Cómo probarla** · «Usa la habilidad mg-guion. Vídeo de 30 s para mostrar cómo ordenar tres tareas. Solo captura de pantalla.»
 - **Qué comprobar** · Los planos suman 30 s y se pueden realizar sin cámara adicional.
 

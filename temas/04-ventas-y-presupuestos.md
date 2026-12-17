@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Prepara un presupuesto desglosado a partir de cantidades, precios y condiciones aportadas.
 
 - **Qué aportar** · Conceptos, unidades, precios, alcance y fechas acordadas.
-- **Qué obtienes** · Tabla de conceptos e importes, subtotal, exclusiones y condiciones por confirmar.
+- **Qué obtienes** · Un presupuesto para el cliente con desglose, subtotal, extras aparte y condiciones pendientes.
 - **Cómo probarla** · «Usa la habilidad mg-presupuesto. 2 sesiones a 80 € y material opcional de 25 €. Sin datos de impuestos.»
 - **Qué comprobar** · Subtotal de 160 €. El material queda fuera. Impuestos por confirmar.
 

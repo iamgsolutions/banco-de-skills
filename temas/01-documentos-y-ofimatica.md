@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Convierte notas y documentos en un informe breve de avance con fuentes y pendientes.
 
 - **Qué aportar** · Notas, destinatario y periodo.
-- **Qué obtienes** · Resumen de cuatro líneas, tabla de avance con fuente por fila y próximo paso para cada bloqueo.
+- **Qué obtienes** · Un párrafo de avance para el destinatario con la cifra comprobada, el bloqueo y el siguiente paso.
 - **Cómo probarla** · «Usa la habilidad mg-informe. Lista A. De 8 tareas, 6 hechas. Nota B. Dos pendientes de revisión.»
 - **Qué comprobar** · Muestra 6 de 8, un 75 % y 2 pendientes. No sumes 8 y 2.
 

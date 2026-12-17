@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Planifica una publicación reversible de una mejora web sin ejecutar cambios.
 
 - **Qué aportar** · Cambio, entorno de prueba, responsable y versión anterior.
-- **Qué obtienes** · Lista de comprobación con responsable, evidencia y condición para detenerse.
+- **Qué obtienes** · Una decisión sobre publicar, condiciones para avanzar y plan de recuperación verificable.
 - **Cómo probarla** · «Usa la habilidad mg-publicacion. Cambia un formulario de contacto y hay una copia de la versión anterior.»
 - **Qué comprobar** · Incluye un envío de prueba simulado, revisión de confirmación y decisión de reversión.
 

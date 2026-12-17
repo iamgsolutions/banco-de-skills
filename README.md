@@ -2,7 +2,7 @@
 
 # Banco de skills para Claude
 
-Elige una tarea, descarga su ZIP y pruébala con un ejemplo de tu negocio. Una *skill* es una carpeta de instrucciones que ayuda a Claude a repetir un trabajo con criterios definidos.
+Una *skill* guarda las reglas de una tarea. Elige una de MG y prueba el ejemplo en Claude o ChatGPT. Recibirás el resultado. Si quieres ver el método, pide «Explícame cómo lo has hecho con mis datos».
 
 **500 fichas** · **25 temas** · **269 ZIP individuales** · **231 referencias sin ZIP**
 

@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Compara ofertas de compra con precios, portes, unidades y condiciones distintas.
 
 - **Qué aportar** · Ofertas y volumen que se necesita.
-- **Qué obtienes** · Tabla con coste comparable, condiciones y pregunta para cada proveedor.
+- **Qué obtienes** · Coste comparable de cada opción y la condición exacta que cambia la elección.
 - **Cómo probarla** · «Usa la habilidad mg-proveedores. A ofrece 10 unidades a 6 € más 8 € de envío. B ofrece 10 a 7 € con envío incluido.»
 - **Qué comprobar** · A suma 68 € y B 70 € en la misma base.
 

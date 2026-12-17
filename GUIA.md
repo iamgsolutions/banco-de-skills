@@ -24,9 +24,9 @@ Consulta las guías de Anthropic sobre [uso de habilidades](https://support.clau
 
 Descarga [mg-informe.zip](https://github.com/iamgsolutions/banco-de-skills/raw/refs/heads/main/descargas/mg/mg-informe.zip), cárgala y abre un chat nuevo.
 
-> Usa mg-informe. En la lista A hay 8 tareas previstas, de las cuales 6 están hechas. La nota B indica que las dos restantes esperan revisión. Prepara un resumen de avance con sus fuentes y el siguiente paso. No inventes la fecha de entrega.
+> Usa mg-informe. Lista A con 8 tareas previstas y 6 terminadas. Según la nota B, las dos restantes esperan revisión. ¿Qué avance comunico?
 
-Deberías ver 6 de 8 completadas, un 75 % y 2 pendientes. Si aparecen 10 tareas, pide que compruebe si B describe las mismas tareas de A. Repite con otro ejemplo antes de utilizar información de trabajo.
+Comprueba que salen 6 de 8, un 75 % y 2 pendientes. Para ver el cálculo, pregunta «¿Cómo has contado las tareas de A y B?».
 
 ## Qué necesita cada skill
 

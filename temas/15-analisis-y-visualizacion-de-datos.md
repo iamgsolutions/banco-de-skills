@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Revisa una tabla para localizar duplicados, vacíos y diferencias antes de elaborar un resumen.
 
 - **Qué aportar** · Tabla, significado de las columnas, periodo e identificador.
-- **Qué obtienes** · Incidencias con número de fila, suma comprobable y preguntas para resolver diferencias.
+- **Qué obtienes** · El neto confirmado con una suma verificable y las filas que requieren revisión.
 - **Cómo probarla** · «Usa la habilidad mg-datos. A 30 €, A 30 €, B sin importe. El identificador debe ser único.»
 - **Qué comprobar** · Marca A como posible duplicado y B como dato ausente. No presentes 60 € como total validado.
 

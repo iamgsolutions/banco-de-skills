@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Contrasta afirmaciones con documentos aportados y señala qué queda por demostrar.
 
 - **Qué aportar** · Texto a revisar, fuentes identificadas y fechas.
-- **Qué obtienes** · Matriz de afirmaciones, respaldo y reformulación prudente.
+- **Qué obtienes** · El texto corregido listo para usar y una relación breve de cambios con sus fuentes.
 - **Cómo probarla** · «Usa la habilidad mg-fuentes. Texto dice entrega en 24 h. Documento A solo confirma envío en 24 h.»
 - **Qué comprobar** · Distingue envío de entrega y corrige la afirmación.
 

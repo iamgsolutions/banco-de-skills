@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Convierte registros de ejemplo en un diseño de tablas con claves y reglas de calidad.
 
 - **Qué aportar** · Registros ficticios y preguntas que deberá responder el sistema.
-- **Qué obtienes** · Diccionario de campos, relaciones y tres pruebas de consistencia.
+- **Qué obtienes** · Las tablas mínimas con sus claves y un ejemplo de totales por registro sin duplicidades.
 - **Cómo probarla** · «Usa la habilidad mg-modelo-datos. Una compra tiene tres artículos. Cada artículo puede repetirse en otras compras.»
 - **Qué comprobar** · Distingue cabecera de compra y líneas. No multiplica el total por tres.
 

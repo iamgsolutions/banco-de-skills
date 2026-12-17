@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Diseña una campaña breve a partir de una oferta, un público y recursos disponibles.
 
 - **Qué aportar** · Oferta, duración, público, canales y presupuesto.
-- **Qué obtienes** · Calendario con canal, pieza, objetivo y medida de seguimiento.
+- **Qué obtienes** · Un plan por canal con texto breve, tiempo asignado y una forma de medir el resultado.
 - **Cómo probarla** · «Usa la habilidad mg-campana. Una semana, dos horas, sin presupuesto publicitario. Objetivo de consultas.»
 - **Qué comprobar** · El plan cabe en dos horas y mide consultas recibidas, sin previsión de ventas.
 

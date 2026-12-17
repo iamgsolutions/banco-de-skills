@@ -13,7 +13,7 @@ Descomprime el paquete del tema una vez. Elige un ZIP interior para subirlo a Cl
 Organiza una semana de trabajo por capacidad, dependencias y compromisos fijos.
 
 - **Qué aportar** · Horas libres por día, tareas, plazos y duración estimada.
-- **Qué obtienes** · Agenda por bloques, horas libres, tareas aplazadas y un cambio que liberaría tiempo.
+- **Qué obtienes** · Una agenda por día con horas, huecos libres y lo que queda fuera.
 - **Cómo probarla** · «Usa la habilidad mg-semana. Lunes 3 h libres. Entrega urgente 2 h. Archivo 90 min sin plazo.»
 - **Qué comprobar** · La carga supera en 30 min el tiempo libre. La entrega tiene prioridad.
 
